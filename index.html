@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>سوق الخير</title><meta name="theme-color" content="#216b4b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="سوق الخير">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="stylesheet" href="./app.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="brandmark">✿</span><b id="storeName">سوق الخير</b></div><div class="top-actions"><button id="mobileMenuBtn" class="icon mobile-menu-toggle" aria-label="القائمة" onclick="openMobileMenu()">☰</button><button id="installBtn" class="install">تثبيت التطبيق</button><button id="notificationBtn" class="icon hidden" title="الطلبات الجديدة" onclick="showPage('orders')">♧<i id="newOrderCount">0</i></button><button id="basketShortcut" class="icon hidden" title="قفة البيع" onclick="showPage('pos')">🛒</button><select id="roleSelect" aria-label="نوع الحساب"><option value="owner">صاحب المحل</option><option value="supplier">المورّد</option><option value="customer">الزبون</option></select></div></header>
+<div class="shell"><aside class="side"><small>متجر المنتوجات المحلية</small><nav id="sideNav"></nav></aside><main id="main" class="main"></main></div>
+<button id="addBtn" class="fab hidden" aria-label="إضافة">+</button><div id="toast" class="toast"></div><div id="modalRoot"></div>
+<script src="./app.js"></script>
+</body></html>
